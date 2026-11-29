@@ -252,6 +252,33 @@ Robotics & Automation | Robotics Platform Integration | Edge Robotics
 
 [GitHub Profile](https://github.com/siddharthlaw)
 
----
+Day 5 – ROS 2 Telemetry Monitoring
+Include:
+
+1. Architecture
+- Robot simulator.
+- ROS 2 publisher.
+- ROS 2 topic.
+- Edge Monitor subscriber.
+2. Telemetry
+- Robot ID.
+- Battery percentage.
+- Speed.
+- Status.
+- Timestamp.
+3. Monitoring features
+- JSON message processing.
+- Robot status display.
+- Low-battery warning.
+4. Testing
+- Publisher-subscriber communication.
+- Topic inspection.
+- Battery warning validation.
+5. Future enhancements
+- Communication-loss detection.
+- Multiple robot monitoring.
+- Fault detection.
+- Telemetry logging.
+- Edge-device deployment.
 
 *This project is a work in progress. Features listed in the development roadmap are planned enhancements unless explicitly marked as completed.*
