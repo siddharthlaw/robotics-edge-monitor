@@ -20,7 +20,7 @@ class RobotTelemetryPublisher(Node):
 
         # Initial robot values
         self.robot_id = "robot_01"
-        self.battery = 100.0
+        self.battery = 50.0
         self.max_speed = 0.8
 
         #Publish telemetry every second
